@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>Faqe Kot 😄</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #4facfe, #00f2fe);
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        .box {
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 15px;
+            display: inline-block;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ffcc00;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #ffaa00;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Mirësevjen 😎</h1>
+        <p>Kjo është një faqe HTML kot, thjesht për provë.</p>
+        
+        <button onclick="ndryshoTekstin()">Kliko këtu</button>
+        
+        <p id="teksti"></p>
+    </div>
+
+    <script>
+        function ndryshoTekstin() {
+            document.getElementById("teksti").innerText = "E pe? JavaScript po punon! 🚀";
+        }
+    </script>
+
+</body>
+</html>
